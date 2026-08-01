@@ -137,28 +137,11 @@ Không tối ưu quá mức khi chưa cần thiết.
 
 # Git
 
-Có thể:
-
-- Commit
-- Push
-- Xóa branch
-- Đổi tên branch
-
-trừ khi người dùng yêu cầu.
 
 ---
 
 # Terminal
 
-Không tự động:
-
-- Xóa file
-- Xóa thư mục
-- Cài package
-- Chạy script nguy hiểm
-- Thay đổi cấu hình hệ thống
-
-Nếu cần thực hiện, phải hỏi trước.
 
 ---
 
